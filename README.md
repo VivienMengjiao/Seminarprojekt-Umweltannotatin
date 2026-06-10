@@ -1,0 +1,2 @@
+# Seminarprojekt-Umweltannotatin
+https://github.com/judymimses/Seminarprojekt_Annotation_von_Umweltphaenomen
